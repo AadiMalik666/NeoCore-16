@@ -16,5 +16,5 @@ Interactive dark-themed 16-bit CPU simulator, two-pass assembler, and Matplotlib
 python gui_simulator.py
 ```
 
-Team
+## Team
 Built by Abdul Ahad Razaq as an Artificial Intelligence lab project at Bahria University, Islamabad.
