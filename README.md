@@ -17,4 +17,4 @@ python gui_simulator.py
 ```
 
 ## Team
-Built by Abdul Ahad Razaq as an Artificial Intelligence lab project at Bahria University, Islamabad.
+Built by Abdul Ahad Razaq as an CSL-327 Computer Architecture Lab project at Bahria University, Islamabad.
